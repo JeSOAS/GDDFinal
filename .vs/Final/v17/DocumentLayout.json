@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|c:\\users\\alex\\desktop\\codes\\create with code\\final\\assets\\game2\\scripts\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\assets\\game2\\scripts\\playercontrollergame3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\playercontrollergame3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\assets\\game2\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\assets\\game2\\scripts\\followplayerx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\followplayerx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\assets\\game2\\scripts\\rotatecamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\rotatecamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\assets\\game2\\scripts\\propellerspin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\propellerspin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\assets\\game2\\scripts\\playercontrollerx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\playercontrollerx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\assets\\game2\\scripts\\pausemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\pausemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\assets\\game2\\scripts\\followplayergame1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\followplayergame1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\assets\\game2\\scripts\\titlemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18A227F1-5C0F-ACA8-E1B1-82377BC58276}|Assembly-CSharp.csproj|solutionrelative:assets\\game2\\scripts\\titlemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FollowPlayerX.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\FollowPlayerX.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\FollowPlayerX.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\FollowPlayerX.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\FollowPlayerX.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T04:04:55.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SpawnManager.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\SpawnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\SpawnManager.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\SpawnManager.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\SpawnManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T03:32:12.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\Enemy.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T03:25:39.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerControllerGame3.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\PlayerControllerGame3.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\PlayerControllerGame3.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\PlayerControllerGame3.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\PlayerControllerGame3.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T03:13:08.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RotateCamera.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\RotateCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\RotateCamera.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\RotateCamera.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\RotateCamera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T03:11:13.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PropellerSpin.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\PropellerSpin.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\PropellerSpin.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\PropellerSpin.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\PropellerSpin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T03:07:35.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FollowPlayerGame1.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\FollowPlayerGame1.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\FollowPlayerGame1.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\FollowPlayerGame1.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\FollowPlayerGame1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T02:53:01.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerControllerX.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\PlayerControllerX.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\PlayerControllerX.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\PlayerControllerX.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\PlayerControllerX.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T02:37:02.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PauseMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\PauseMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\PauseMenu.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\PauseMenu.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\PauseMenu.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T02:36:17.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TitleMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\TitleMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Game2\\Scripts\\TitleMenu.cs",
+              "ToolTip": "C:\\Users\\Alex\\Desktop\\codes\\Create with Code\\Final\\Assets\\Game2\\Scripts\\TitleMenu.cs",
+              "RelativeToolTip": "Assets\\Game2\\Scripts\\TitleMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T02:35:47.783Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
